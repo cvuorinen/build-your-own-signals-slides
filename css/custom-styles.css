@@ -43,6 +43,10 @@
     }
   }
 
+  i {
+    font-style: italic;
+  }
+
   em {
     font-style: normal;
     font-weight: bold;
@@ -207,6 +211,15 @@
       margin-bottom: 1rem;
     }
 
+    h5 {
+      font-size: 1.2rem;
+    }
+
+    p {
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+
     p.fragment {
       margin-top: 0.5rem;
       margin-left: 0.5rem;
@@ -217,7 +230,7 @@
     display: inline-block;
     width: 150px;
     height: 50px;
-    background: url(../img/JSN_Logo_Black.png) no-repeat center center;
+    background: url(../img/helsinkijs.jpg) no-repeat center center;
     background-size: contain;
   }
 
@@ -257,7 +270,7 @@
 }
 
 html[data-theme="dark"] .reveal .conf-logo {
-    background-image: url(../img/JSN_Logo_White.png);
+    background-image: url(../img/helsinkijs.jpg);
   }
 
 .no-header .reveal .header {
